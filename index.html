@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>Error</title>
+</head>
+<body>
+    <p id="error"></p>
+    <script>
+        try{
+            alert("hello,everything is ok")
+        }
+        catch(err){
+            document.getElementById("error").innerHTML = err
+        }
+    </script>
+</body>
+</html>
